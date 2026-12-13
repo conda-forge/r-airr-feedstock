@@ -3,7 +3,7 @@
 
 package:
   name: r-airr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: e4932ec84dad46d37327ab5aa5a34b95095677b6392bff2f59fd473eb942da52
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
